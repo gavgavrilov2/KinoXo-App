@@ -11,7 +11,7 @@
 Каталог, закладки, комнаты для совместного просмотра и скачивание — в одном нативном приложении.
 
 ![Платформы](https://img.shields.io/badge/iOS%20%2F%20iPadOS-16%2B-blue)
-![tvOS](https://img.shields.io/badge/Apple%20TV-tvOS-black)
+![tvOS](https://img.shields.io/badge/Apple%20TV-tvOS%2017.2%2B-black)
 ![Статус](https://img.shields.io/badge/статус-закрытое%20тестирование-orange)
 
 </div>
@@ -59,8 +59,8 @@ KinoXo — нативное приложение на SwiftUI с собстве�
 |---|---|---|
 | iPhone | iOS 16 и новее | ✅ тестируется |
 | iPad | iPadOS 16 и новее | ✅ тестируется |
-| Apple TV | tvOS | 🧪 тестируется |
-| Android | уточняется | 💭 возможно, в планах |
+| Apple TV | tvOS 17.2 и новее | 🧪 тестируется |
+| Android | Android 8.0 и новее (планируемый минимум) | 💭 возможно, в планах |
 
 Для воспроизведения используется плеер mpv, он открывает большинство форматов и качеств.
 
