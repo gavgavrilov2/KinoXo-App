@@ -22,13 +22,20 @@
 
 KinoXo — нативное приложение на SwiftUI с собственным плеером на базе **mpv**. Никаких оболочек над сайтами: всё работает как настоящее приложение Apple — плавные анимации, жесты и управление с пульта Apple TV.
 
-<p align="center">
-  <img src="screenshots/iphone-home.jpg" width="31%" alt="Главная на iPhone" />
-  <img src="screenshots/iphone-detail.jpg" width="31%" alt="Страница фильма" />
-</p>
+### iPhone
 
 <p align="center">
-  <img src="screenshots/ipad-home.jpg" width="62%" alt="Главная на iPad" />
+  <img src="screenshots/iphone-home.jpg" width="30%" alt="Главная на iPhone" />
+  <img src="screenshots/iphone-detail.jpg" width="30%" alt="Страница фильма на iPhone" />
+  <img src="screenshots/iphone-profile.jpg" width="30%" alt="Профиль: аватар и цвет оформления" />
+</p>
+
+### iPad
+
+<p align="center">
+  <img src="screenshots/ipad-home.jpg" width="31%" alt="Главная на iPad" />
+  <img src="screenshots/ipad-detail.jpg" width="31%" alt="Страница фильма на iPad" />
+  <img src="screenshots/ipad-search.jpg" width="31%" alt="Поиск на iPad" />
 </p>
 
 ## Возможности
