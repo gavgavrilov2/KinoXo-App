@@ -38,6 +38,17 @@ KinoXo — нативное приложение на SwiftUI с собстве�
   <img src="screenshots/ipad-search.jpg" width="31%" alt="Поиск на iPad" />
 </p>
 
+### Apple TV
+
+<p align="center">
+  <img src="screenshots/appletv-home.jpg" width="48%" alt="Главная на Apple TV" />
+  <img src="screenshots/appletv-catalog.jpg" width="48%" alt="Каталог на Apple TV" />
+</p>
+<p align="center">
+  <img src="screenshots/appletv-detail.jpg" width="48%" alt="Страница фильма на Apple TV" />
+  <img src="screenshots/appletv-bookmarks.jpg" width="48%" alt="Закладки и папки на Apple TV" />
+</p>
+
 ## Возможности
 
 | | |
